@@ -1,0 +1,6 @@
+pyrofork
+pillow
+requests
+TgCrypto
+flask
+gunicorn
