@@ -12,7 +12,7 @@ logging.basicConfig(level=logging.WARNING, format='%(levelname)s: %(message)s')
 logger = logging.getLogger(__name__)
 
 # OWNER ID - Change this to YOUR user ID!
-OWNER_ID = 1302933634  # ⚠️ CHANGE THIS TO YOUR ID!
+OWNER_ID = 5543390445  # ⚠️ CHANGE THIS TO YOUR ID!
 
 # Admin list file
 ADMINS_FILE = "admins.json"
